@@ -1,0 +1,48 @@
+*Install Kanna globally with Bun.*
+
+Kanna ships as a global Bun CLI: `@cuongtran001/kanna`.
+
+## Requirements
+
+- macOS or Linux (Windows not supported)
+- [Bun](https://bun.sh) 1.3.11 or newer — install with `curl -fsSL https://bun.sh/install | bash`
+- Credentials for at least one provider:
+  - **Claude** — a Claude OAuth token, added in [Settings → Providers](Getting-Started-Oauth-Pool-Setup)
+  - **Codex** — a working `codex` CLI login
+  - **OpenRouter** — an OpenRouter API key
+
+## Install
+
+```bash
+bun install -g @cuongtran001/kanna
+```
+
+## Run
+
+From any project directory:
+
+```bash
+kanna
+```
+
+Kanna opens in your browser at [`localhost:3210`](http://localhost:3210).
+
+Everything is configured with flags — `kanna --help` lists them. The common ones
+are `--port`, `--password` and `--remote`; see
+[Self-host basics](Guides-Ops-Self-Host) if you are exposing the instance.
+
+Your data lives in `~/.kanna`.
+
+## Update
+
+```bash
+bun install -g @cuongtran001/kanna@latest
+```
+
+Or use the in-app **Update** button — see [Self-update](Guides-Ops-Self-Update).
+
+## Uninstall
+
+```bash
+bun pm uninstall -g @cuongtran001/kanna
+```
