@@ -30,6 +30,7 @@
   - [Beacons — pair a machine](Guides-User-Beacons)
   - [Custom endpoints (GLM, Qwen, Kimi, DeepSeek, MiniMax)](Guides-User-Custom-Endpoints)
   - [FAQ](Guides-User-Faq)
+  - [Inbox](Guides-User-Inbox)
   - [MCP sources](Guides-User-Mcp-Sources)
   - [User Guide Overview](Guides-User-Overview)
   - [Push notifications](Guides-User-Push-Notifications)
