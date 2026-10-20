@@ -35,6 +35,7 @@
   - [User Guide Overview](Guides-User-Overview)
   - [Push notifications](Guides-User-Push-Notifications)
   - [Remote MCP server](Guides-User-Remote-Mcp)
+  - [Service bus (NATS)](Guides-User-Service-Bus)
   - [Subagents](Guides-User-Subagents)
   - [Troubleshooting](Guides-User-Troubleshooting)
   - [Inbound webhooks](Guides-User-Webhooks)
