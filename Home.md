@@ -56,3 +56,8 @@ them with the full transcript intact.
 Each project also gets a kanban board. Starting work on a card cuts a
 branch, a git worktree and a chat in one gesture — which is what makes
 three agents working at once safe from each other.
+
+
+## Partners
+
+[Undercroft](https://undercroft.lowbit.link) is an open-source, Vietnamese-first data platform that takes any REST source through an immutable raw lake and Postgres into dbt models and BI, and serves an MCP endpoint that Kanna connects to as an MCP client over OAuth. See its [source](https://github.com/muitneliss/undercroft) and [blog](https://blog.undercroft.lowbit.link).
