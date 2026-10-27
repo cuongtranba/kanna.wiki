@@ -49,7 +49,7 @@ architecture budget uses ceilings rather than exact line pins.
 bun run test src/server/<file>.test.ts
 ```
 
-Never bare `bun test` — see [Lint & Tests](Guides-Contributing-Lint-And-Tests).
+`bun run test` runs Vitest under Bun — see [Lint & Tests](Guides-Contributing-Lint-And-Tests).
 
 ## Before you push
 
