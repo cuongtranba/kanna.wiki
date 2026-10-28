@@ -49,6 +49,7 @@
   - [Pull Requests](Guides-Contributing-Pull-Requests)
   - [Releasing](Guides-Contributing-Releasing)
   - [Secret Scanning](Guides-Contributing-Secret-Scanning)
+  - [From send to "Starting..."](Guides-Contributing-Send-To-Starting)
 - Ops & Self-Host
   - [Cloudflare tunnel](Guides-Ops-Cloudflare-Tunnel)
   - [Deploy with Docker](Guides-Ops-Docker)
