@@ -33,6 +33,7 @@
   - [Inbox](Guides-User-Inbox)
   - [MCP sources](Guides-User-Mcp-Sources)
   - [User Guide Overview](Guides-User-Overview)
+  - [Messaging between chats](Guides-User-Peer-Messaging)
   - [Push notifications](Guides-User-Push-Notifications)
   - [Remote MCP server](Guides-User-Remote-Mcp)
   - [Service bus (NATS)](Guides-User-Service-Bus)
