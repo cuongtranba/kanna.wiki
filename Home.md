@@ -20,7 +20,7 @@ Register one Claude OAuth token, or several. Kanna picks the least-loaded
 one per chat and falls over automatically when a token hits a rate limit,
 so a long session does not stop at the first limit you reach.
 
-Codex and OpenRouter sit beside Claude in the same composer. Switch
+Codex, Antigravity and OpenRouter sit beside Claude in the same composer. Switch
 provider mid-chat; previous turns stay where they are.
 
 ## Subagents that report back.
