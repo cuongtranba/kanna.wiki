@@ -35,7 +35,6 @@ tuning knobs — none of them is needed for a normal install.
 | `KANNA_IMPORT_FOLLOW_POLL_MS` | `2000` | Stat-poll tick interval driving the single-session-import live-tail FollowedSessionRegistry. |
 | `KANNA_LOG_ANALYTICS` | `0` | Set to "1" to log analytics payloads to stderr. Debugging aid. |
 | `KANNA_LOG_CLAUDE_STEER` | `0` | Set to "1" to log mid-turn steering messages sent to Claude. Debugging aid. |
-| `KANNA_MCP_TOOL_CALLBACKS` | `0` | Set to "1" to route AskUserQuestion / ExitPlanMode / built-in shims through the durable approval protocol. |
 | `KANNA_MEMLOG_MS` | `60000` | Interval between "[kanna/mem] rss=…" process-memory log lines. Set to 0 to disable. |
 | `KANNA_MERMAID_GUARD` | `enabled` | Set to "disabled" to stop the end-of-turn check that asks the model to fix a mermaid diagram that would not render. The validate_mermaid tool stays registered either way. |
 | `KANNA_NATS_RELEASE_BASE` | `https://github.com/nats-io/nats-server/releases/download` | Where the embedded service bus downloads nats-server from. Machine-local test override; every download is still checked against that base's SHA256SUMS. |
