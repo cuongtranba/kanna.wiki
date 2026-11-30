@@ -70,5 +70,6 @@
 - [Env Vars](Reference-Env-Vars)
 - [Keybindings](Reference-Keybindings)
 - [Performance Alerts](Reference-Performance-Alerts)
+- [KSEP Self-Evolution](Reference-Ksep)
 
 **[Changelog](https://github.com/cuongtranba/kanna/blob/main/CHANGELOG.md)**
