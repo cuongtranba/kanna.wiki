@@ -71,7 +71,8 @@ lost when its context is wiped.
 > Both are retired. `setup_loop` now refuses a `tracking_file` instead of
 > importing it. Unfinished tasks from Kanna's old list are kept, read-only: the
 > Tasks card counts them and offers **Recreate as native tasks**, which asks the
-> agent to recreate the ones that still matter.
+> agent to recreate the ones that still matter, and **Dismiss**, which stops
+> counting the rest. Dismissed tasks stay on disk as history.
 
 ## The verify command is the oracle
 
