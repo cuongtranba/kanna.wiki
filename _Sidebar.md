@@ -28,6 +28,7 @@
 
 - User Guide
   - [Beacons — pair a machine](Guides-User-Beacons)
+  - [ChatGPT advisor](Guides-User-Chatgpt-Advisor)
   - [Custom endpoints (GLM, Qwen, Kimi, DeepSeek, MiniMax)](Guides-User-Custom-Endpoints)
   - [FAQ](Guides-User-Faq)
   - [Inbox](Guides-User-Inbox)
