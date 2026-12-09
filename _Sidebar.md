@@ -31,6 +31,7 @@
   - [ChatGPT advisor](Guides-User-Chatgpt-Advisor)
   - [Custom endpoints (GLM, Qwen, Kimi, DeepSeek, MiniMax)](Guides-User-Custom-Endpoints)
   - [FAQ](Guides-User-Faq)
+  - [Project harness — boundary and defaults](Guides-User-Harness-Profile)
   - [Inbox](Guides-User-Inbox)
   - [MCP sources](Guides-User-Mcp-Sources)
   - [User Guide Overview](Guides-User-Overview)
