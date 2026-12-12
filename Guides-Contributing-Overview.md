@@ -1,6 +1,6 @@
 *How to contribute to Kanna.*
 
-Kanna is a community fork. PRs are welcome — see the guides below for the rules of the road.
+Kanna is an independent open-source project. PRs are welcome — see the guides below for the rules of the road.
 
 - [Filing Issues](Guides-Contributing-Issues) — the bug and feature forms, and what makes an issue implementable
 - [Architecture](Guides-Contributing-Architecture) — event sourcing, the IO seal, C3 docs
