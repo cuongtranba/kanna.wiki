@@ -34,7 +34,6 @@ tuning knobs — none of them is needed for a normal install.
 | `KANNA_LOG_CLAUDE_STEER` | `0` | Set to "1" to log mid-turn steering messages sent to Claude. Debugging aid. |
 | `KANNA_MEMLOG_MS` | `60000` | Interval between "[kanna/mem] rss=…" process-memory log lines. Set to 0 to disable. |
 | `KANNA_MERMAID_GUARD` | `enabled` | Set to "disabled" to stop the end-of-turn check that asks the model to fix a mermaid diagram that would not render. The validate_mermaid tool stays registered either way. |
-| `KANNA_NATS_RELEASE_BASE` | `https://github.com/nats-io/nats-server/releases/download` | Where the embedded service bus downloads nats-server from. Machine-local test override; every download is still checked against that base's SHA256SUMS. |
 | `KANNA_OPENROUTER_FIRST_ENTRY_TIMEOUT_MS` | `120000` | Fail-close timeout for an OpenRouter or custom endpoint turn whose SDK stream stalls before the first transcript entry. |
 | `KANNA_OTEL` | `(unset)` | Overrides the Settings telemetry toggle: "disabled" hard-disables export, "enabled" turns it on even when the setting is off. Unset means the setting decides. |
 | `KANNA_OTEL_METRIC_INTERVAL_MS` | `15000` | How often metrics are exported to the OTLP endpoint. |
