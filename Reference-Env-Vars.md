@@ -9,7 +9,7 @@ tuning knobs — none of them is needed for a normal install.
 > `KANNA_PORT`, `KANNA_PASSWORD` and `KANNA_HOME` do **not** exist. Kanna has
 > never read them, and setting one does nothing.
 >
-> - Port and password are **CLI flags**: `kanna --port 8080 --password <secret>`.
+> - Port and password are **CLI flags**: `kanna --port 8080 --password-file <path>`.
 >   See [Self-host basics](Guides-Ops-Self-Host).
 > - The data directory is always `~/.kanna` — it follows `HOME`, so relocating it
 >   means running Kanna with a different `HOME`.
@@ -33,6 +33,7 @@ tuning knobs — none of them is needed for a normal install.
 | `KANNA_IMPORT_FOLLOW_ACTIVE_WINDOW_MS` | `600000` | A single-session import only auto-arms live-tailing when the source file mtime is within this window of "now". |
 | `KANNA_IMPORT_FOLLOW_IDLE_MS` | `600000` | The live-tail registry stops following a session after this long with no source file growth. |
 | `KANNA_IMPORT_FOLLOW_POLL_MS` | `2000` | Stat-poll tick interval driving the single-session-import live-tail FollowedSessionRegistry. |
+| `KANNA_LEFTOVER_MEMORY_LIMIT_MB` | `25% of the machine's memory` | How much memory the processes that Claude and Codex left running may hold together before Kanna stops the largest ones. Processes of an agent that is still running do not count. Set to 0 to turn this off. |
 | `KANNA_LOG_ANALYTICS` | `0` | Set to "1" to log analytics payloads to stderr. Debugging aid. |
 | `KANNA_LOG_CLAUDE_STEER` | `0` | Set to "1" to log mid-turn steering messages sent to Claude. Debugging aid. |
 | `KANNA_MEMLOG_MS` | `60000` | Interval between "[kanna/mem] rss=…" process-memory log lines. Set to 0 to disable. |
