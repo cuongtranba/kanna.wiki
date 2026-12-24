@@ -1,10 +1,10 @@
 *Send your first turn in Kanna.*
 
-After [installing](Getting-Started-Install) Kanna, run `kanna` from any project directory. The web UI opens at `http://localhost:3210`.
+After [installing](Getting-Started-Install) Kanna, run `kanna` from any directory. The web UI opens at `http://localhost:3210`.
 
 ## Create a project
 
-Kanna auto-discovers projects from your Claude and Codex local history. Your current working directory is added as a new project on first launch.
+Kanna discovers projects from your Claude and Codex local history and lists them under **Projects**; opening one saves it. For any other folder, use **Add project** on Home.
 
 ![Sidebar with project groups](screenshots/light/sidebar-projects.png)
 

@@ -8,10 +8,10 @@ ideas explain almost everything else in these docs.
 ![Architecture diagram: the Kanna web app talks to a Bun server over WebSocket; its agent coordinator records every event, runs turns on the Claude Agent SDK or the Codex app-server, and those agents edit your project worktree and call your MCP servers and Kanna's own tools.](diagrams/kanna-architecture.svg)
 
 The browser sends commands over a WebSocket. The **agent coordinator** runs each
-turn on a provider: the Claude Agent SDK (which also serves OpenRouter models)
-the Codex app-server, or `agy` over the Agent Client Protocol. The agent edits files in the chat's project or worktree,
+turn on a provider: the Claude Agent SDK (which also serves OpenRouter models
+and custom endpoints), the Codex app-server, or `agy` over the Agent Client Protocol. The agent edits files in the chat's project or worktree,
 and calls tools: your own [MCP servers](Features-Advanced#custom-mcp-servers)
-and Kanna's tools for subagents, cron, boards and the task list.
+and Kanna's tools for subagents, cron, loops and boards.
 
 ## Everything is an event
 

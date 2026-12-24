@@ -2,14 +2,15 @@
 
 ## Give risky work its own checkout
 
-Kanna does not sandbox the agent, so the cheapest safety measure is a checkout
-you are willing to lose. The board flow does this in one gesture:
+Unless the project's [harness](Guides-User-Harness-Profile) is set to Workspace,
+agents can write anywhere you can, so the cheapest safety measure is a checkout you
+are willing to lose. The board flow does this in one gesture:
 
 1. Add a card to the project's [board](Features-Boards)
 2. **Start work** on it
 
-Kanna cuts a branch, creates a worktree at
-`../.kanna-worktrees/<repo>/<branch>`, opens a chat rooted there, and moves the
+Kanna cuts a branch, creates a worktree in `../.kanna-worktrees/<repo>/` named after
+the branch, opens a chat rooted there, and moves the
 card to the in-progress column. Your main checkout is untouched, and you can run
 several cards at once without the agents colliding.
 
@@ -21,12 +22,12 @@ with the worktree — merge, discard, or leave it.
 
 For changes you want to review before anything runs:
 
-1. Type your prompt and toggle **Plan mode** in the composer
+1. Choose **Plan Mode** in the composer and send your prompt
 2. The agent proposes a plan and stops for approval
-3. Approve, edit, or cancel before any tool runs
+3. Choose **Approve**, **Approve & Clear**, **Suggest Edits** or **Cancel**
 
-Plan approvals go through Kanna's durable protocol, so a pending plan survives a
-server restart instead of stranding the chat.
+A pending plan waits as long as you need, but only in memory: a
+[server restart does not keep it](Features-Security-Sandboxing).
 
 ## Provider switching mid-chat
 
@@ -46,7 +47,7 @@ For work that should repeat until a goal is met, use a [loop](Features-Loops).
 
 ## Import sessions you started in the CLI
 
-The sidebar's **Import Claude sessions** brings `~/.claude/projects/` sessions
+**Import Claude sessions** on the **Projects** page brings `~/.claude/projects/` sessions
 into Kanna with their transcripts. A session Claude Code is still writing to
 keeps catching up as it grows.
 

@@ -8,6 +8,7 @@ Kanna is an independent open-source project. PRs are welcome — see the guides 
 - [Pull Requests](Guides-Contributing-Pull-Requests) — where to open, how to target
 - [Lint & Tests](Guides-Contributing-Lint-And-Tests) — CI gates
 - [Dev Workflow](Guides-Contributing-Dev-Workflow) — local setup, worktrees, fast iteration
+- [Secret Scanning](Guides-Contributing-Secret-Scanning) — gitleaks, the local hook, what to do after a leak
 - [Releasing](Guides-Contributing-Releasing) — release-please, commit messages, recovering a failed publish
 
 Agents read the short rule set in [`CLAUDE.md`](https://github.com/cuongtranba/kanna/blob/main/CLAUDE.md) and the skills under `.claude/skills/`; each rule is enforced by a gate whose error message explains the fix, and these pages give the longer background.
