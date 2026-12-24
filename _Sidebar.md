@@ -14,7 +14,7 @@
 - [Generative UI](Features-Generative-Ui)
 - [Projects & Sessions](Features-Projects-Sessions)
 - [Boards](Features-Boards)
-- [Multi-repo Stacks](Features-Multi-Repo-Stacks)
+- [Chats Across Projects](Features-Multi-Project-Chats)
 - [Slash Commands](Features-Slash-Commands)
 - [Cron Jobs](Features-Cron-Jobs)
 - [Loops](Features-Loops)
