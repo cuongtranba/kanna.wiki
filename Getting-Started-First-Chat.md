@@ -4,7 +4,7 @@ After [installing](Getting-Started-Install) Kanna, run `kanna` from any director
 
 ## Create a project
 
-Kanna discovers projects from your Claude and Codex local history and lists them under **Projects**; opening one saves it. For any other folder, use **Add project** on Home.
+Kanna discovers projects from your Claude and Codex local history and lists them under **Projects**; opening one saves it. For any other folder, choose **Add project…** in the project picker on Home.
 
 ![Sidebar with project groups](screenshots/light/sidebar-projects.png)
 
