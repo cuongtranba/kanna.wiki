@@ -66,7 +66,8 @@ lost when its context is wiped.
   what the last one already burned an iteration on.
 - Kanna only **reads** the loop's list: it watches the agents' task tool results and
   shows them in the chat footer, in a card titled **Progress** while a loop is armed
-  and **Tasks** otherwise.
+  and **Tasks** otherwise. The card is one line: the current step, any failures and
+  how many tasks are done. Click it to see the full list, opened at the current step.
 
 > [!NOTE]
 > **Plans from older loops**
